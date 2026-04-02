@@ -78,6 +78,17 @@ Each of these algorithms has its strengths and is suitable for different aspects
 
 - **Personalized Recommendations**: Tailored recommendations based on user data and interaction history make chatbot conversations more engaging. Adapting response strategies to individual user preferences ensures that chatbots deliver content that resonates with users, enhancing engagement.
 
+## AI Lesson Planning & Curriculum Tools
+Open-source and commercial tools that help teachers generate lesson plans, assessments, and differentiated materials using AI.
+
+- **[Claw-ED](https://github.com/SirhanMacx/Claw-ED)**: Open-source AI teaching assistant. Ingests your existing curriculum files, extracts your pedagogical fingerprint, and generates complete lesson packages (DOCX, PPTX) in your own voice. Supports fine-tuning on teacher feedback, runs locally with no subscription, and integrates with Ollama for free local inference. `pip install clawed`
+
+- **[OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)**: Tsinghua University's multi-agent interactive classroom platform. Converts any topic or document into a live classroom with AI teachers, classmates, whiteboard, TTS, quizzes, and interactive simulations. Exports to .pptx and .html.
+
+- **[MagicSchool AI](https://www.magicschool.ai)**: Widely used web-based AI for lesson planning, differentiation, and teacher communication.
+
+- **[Eduaide.Ai](https://www.eduaide.ai)**: AI content generator for lesson plans, rubrics, assessments, and classroom materials across subjects and grade levels.
+
 ## Chatbots in Education
 - **Jill Watson at the University of Georgia:** A chatbot designed for a computer science course, increasing student engagement and showing promise for broader educational use.
 
